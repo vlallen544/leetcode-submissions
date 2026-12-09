@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/vlallen544/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-93-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-94-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -97,6 +97,7 @@
 | 1700 | [Number Of Students Unable To Eat Lunch](Easy/1700-number-of-students-unable-to-eat-lunch/) | `Easy` | — |
 | 1721 | [Swapping Nodes In A Linked List](Medium/1721-swapping-nodes-in-a-linked-list/) | `Medium` | — |
 | 1748 | [Sum Of Unique Elements](Easy/1748-sum-of-unique-elements/) | `Easy` | — |
+| 1979 | [Find Greatest Common Divisor Of Array](Easy/1979-find-greatest-common-divisor-of-array/) | `Easy` | — |
 | 2095 | [Delete The Middle Node Of A Linked List](Medium/2095-delete-the-middle-node-of-a-linked-list/) | `Medium` | — |
 | 2235 | [Add Two Integers](Easy/2235-add-two-integers/) | `Easy` | — |
 | 2270 | [Number Of Ways To Split Array](Medium/2270-number-of-ways-to-split-array/) | `Medium` | — |
