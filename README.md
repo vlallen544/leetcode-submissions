@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/vlallen544/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-98-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-99-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -20,6 +20,7 @@
 | 24 | [Swap Nodes In Pairs](Medium/0024-swap-nodes-in-pairs/) | `Medium` | — |
 | 26 | [Remove Duplicates From Sorted Array](Easy/0026-remove-duplicates-from-sorted-array/) | `Easy` | — |
 | 27 | [Remove Element](Easy/0027-remove-element/) | `Easy` | — |
+| 33 | [Search In Rotated Sorted Array](Medium/0033-search-in-rotated-sorted-array/) | `Medium` | — |
 | 35 | [Search Insert Position](Easy/0035-search-insert-position/) | `Easy` | — |
 | 53 | [Maximum Subarray](Medium/0053-maximum-subarray/) | `Medium` | — |
 | 61 | [Rotate List](Medium/0061-rotate-list/) | `Medium` | — |
