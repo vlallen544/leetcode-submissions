@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/vlallen544/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-99-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-100-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -14,6 +14,7 @@
 | 1 | [Two Sum](Easy/0001-two-sum/) | `Easy` | — |
 | 2 | [Add Two Numbers](Medium/0002-add-two-numbers/) | `Medium` | — |
 | 7 | [Reverse Integer](Medium/0007-reverse-integer/) | `Medium` | — |
+| 15 | [3sum](Medium/0015-3sum/) | `Medium` | — |
 | 19 | [Remove Nth Node From End Of List](Medium/0019-remove-nth-node-from-end-of-list/) | `Medium` | — |
 | 20 | [Valid Parentheses](Easy/0020-valid-parentheses/) | `Easy` | — |
 | 21 | [Merge Two Sorted Lists](Easy/0021-merge-two-sorted-lists/) | `Easy` | — |
