@@ -3,7 +3,7 @@
 **Curated Data Structures and Algorithms Solutions** organized by problem ID and difficulty.
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-DSA_Solutions-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/vlallen544/)
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-101-brightgreen)](#-problem-catalog)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-102-brightgreen)](#-problem-catalog)
 
 ---
 
@@ -111,6 +111,7 @@
 | 2487 | [Remove Nodes From Linked List](Medium/2487-remove-nodes-from-linked-list/) | `Medium` | — |
 | 2574 | [Left And Right Sum Differences](Easy/2574-left-and-right-sum-differences/) | `Easy` | — |
 | 3701 | [Compute Alternating Sum](Easy/3701-compute-alternating-sum/) | `Easy` | — |
+| 3732 | [Maximum Product Of Three Elements After One Replacement](Medium/3732-maximum-product-of-three-elements-after-one-replacement/) | `Medium` | — |
 | 3884 | [First Matching Character From Both Ends](Easy/3884-first-matching-character-from-both-ends/) | `Easy` | — |
 
 ---
